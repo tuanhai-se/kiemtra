@@ -6,7 +6,9 @@ namespace piedteam_net1_2_hocmienphi.repository
     public class AppDbContext : DbContext
     {
         public DbSet<Category> Categories { get; set; }
-        
+        public DbSet<User> Users { get; set; }
+        public DbSet<Mentor> Mentors { get; set; }
+        public DbSet<MentorCategory> MentorCategories{ get; set; }
         public AppDbContext(DbContextOptions<AppDbContext> options) 
             : base(options) { }
 

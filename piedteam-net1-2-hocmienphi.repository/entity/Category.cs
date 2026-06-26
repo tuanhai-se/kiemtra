@@ -11,6 +11,9 @@ public class Category : BaseEntity<Guid>
     
     public ICollection<Category> Children { get; set; } //Mảng, Array, List
     
+    //Đây là mối quan hệ 1 nhiều có 1 list<>
+    public ICollection<MentorCategory> MentorCategories { get; set; }
+    
     // Nhờ khai báo ParentId và Parent,
     // mà Entity Framework sẽ tự động hiểu rằng,
     // giữa 2 trường này có mối quan hệ với nhau,
